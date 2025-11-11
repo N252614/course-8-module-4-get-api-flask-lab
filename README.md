@@ -159,3 +159,24 @@ After completing this lab, you will:
 ✅ Return structured JSON and meaningful HTTP responses  
 
 This lays the foundation for full CRUD APIs in the next module.
+
+
+## Flask Products API
+
+This  Flask API provides product data using RESTful GET endpoints.
+
+### Endpoints
+
+- **GET /** – Returns a welcome message  
+- **GET /products** – Returns all products  
+- **GET /products/<id>** – Returns a product by ID or a 404 error if not found  
+- **GET /products?category=books** – Filters products by category (case-insensitive)
+
+### Example JSON response
+```json
+{
+  "id": 2,
+  "name": "Book",
+  "price": 14.99,
+  "category": "books"
+}
